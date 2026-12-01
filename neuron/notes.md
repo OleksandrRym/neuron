@@ -7,7 +7,8 @@ da/dc - derevativa a to c ( How chenge if we change )
 dL / dL =1
 
 
-
+## Tensor
+ - arraay of number for fast compute in TPU 
 ## Vector:
   - array of Scalar
     - Scalar - number
