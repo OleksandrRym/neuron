@@ -24,3 +24,8 @@ dL / dL =1
 - Weight between 2 neuron
 ## tanh function
 - is an activation function that maps any real-valued input to the range (−1, 1).
+
+
+# Makemore
+
+## bigram
