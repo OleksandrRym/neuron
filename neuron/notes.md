@@ -26,6 +26,7 @@ dL / dL =1
 - is an activation function that maps any real-valued input to the range (−1, 1).
 
 
-# Makemore
-
 ## bigram
+- compare by 2 
+
+## Deterministic - when we always have expected result
