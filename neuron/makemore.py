@@ -24,19 +24,17 @@ if __name__ == '__main__':
             chstr = itos[i] + itos[j]
             plt.text(j, i, chstr, ha="center", va="bottom", color='gray')
             plt.text(j, i, N[i, j].item(), ha="center", va="top", color='gray')
-  #  plt.axis('off');
-  #  plt.show()
-    print(N[0])
-    #probability vector
-    p = N[0].float()
-    p = p/p.sum()
-    print(p)
 
     g = torch.Generator().manual_seed(2147483647)
     p = torch.rand(3,generator = g)
-    p = p/p.sum()
-    print(p)
-
-    print(torch.multinomial(p, num_samples=20,replacement=True, generator = g))
-
-
+    for _ in range(50):
+        out =[]
+        ix = 0
+        while True:
+            p = N[ix].float()
+            p = p/p.sum()
+            ix = torch.multinomial(p, num_samples=1, replacement=True, generator=g).item()
+            out.append(itos[ix])
+            if ix == 0:
+                break
+        print(''.join(out))
